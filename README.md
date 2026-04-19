@@ -1,16 +1,20 @@
-# Pavilio
+# pavilio-ai — placeholder
 
-**AI agent workflow for developers.**
+This repo name is reserved to match the `pavilio-ai` package published on
+[npm](https://www.npmjs.com/package/pavilio-ai) and [PyPI](https://pypi.org/project/pavilio-ai/).
 
-A local control room for managing AI coding agents — terminal sessions, project tracking, knowledge base, git integration, and AFK Telegram bridge. All from a browser.
+All code and active development live at:
 
-🚧 **Coming soon.** This repo is reserved. The current working codebase lives at [gmotyl/motyl-ai-workflow](https://github.com/gmotyl/motyl-ai-workflow) and will be renamed here.
+## → [github.com/gmotyl/pavilio](https://github.com/gmotyl/pavilio)
 
-## Links
+**Links**
 
-- Website (soon): [pavilio.ai](https://pavilio.ai)
-- Docs (soon): [pavilio.dev](https://pavilio.dev)
+| Resource | Location |
+|----------|----------|
+| Code | https://github.com/gmotyl/pavilio |
+| Website | https://pavilio.ai |
+| Docs | https://pavilio.motyl.dev |
 
 ---
 
-Built by [@gmotyl](https://github.com/gmotyl). Formerly `motyl-ai-workflow`.
+_Placeholder updated 2026-04-19._
